@@ -1,0 +1,11 @@
+{
+  "name": "MAIN_BRIDGE",
+  "short_name": "MAIN_BRIDGE",
+  "lang": "fr-FR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5efe2",
+  "theme_color": "#0b6e4f",
+  "description": "Plateforme d'apprentissage inclusive, offline-first et orientée accessibilité.",
+  "icons": []
+}
